@@ -17,7 +17,7 @@ This research artifact accompanies the manuscript by Ninh-Thuan Truong and Thanh
 ## Results
 
 - **Main run.** Across six IPC domains, 608 of 1,743 comparable pairs produced different successor states. The same-goal control agreed in 113 of 113 instances.
-- **Timeout sensitivity.** The fixed cohort increased to 623 divergent pairs out of 1,758 comparable pairs. The sensitivity logs distinguish planner timeouts from invariant certificates for cyclic Blocksworld goals.
+- **Timeout sensitivity.** The fixed cohort increased to 616 divergent pairs out of 1,758 comparable pairs (35.04%). Of 15 recovered comparable pairs, eight diverged. The sensitivity logs distinguish planner timeouts from invariant certificates for cyclic Blocksworld goals.
 - **Exact and A*.** Of the 26 completed exact follow-up pairs, seven have disjoint optimal successor sets, including four with a nonempty plan in both branches. All 52 A* branches matched the exact optimal cost and returned a successor belonging to the enumerated set.
 
 ## Dependencies
