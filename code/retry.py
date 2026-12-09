@@ -55,7 +55,10 @@ def retry(job):
     if index is not None:
         row['kind'] = pair['kind']
         if result.get('validated') and pair['baseline'].get('validated'):
-            row['diverged'] = result['next'] != pair['baseline']['next']
+            # Compare ground fact sets after normalizing JSON lists and replay tuples.
+            baseline_next = frozenset(map(tuple, pair['baseline']['next']))
+            modified_next = frozenset(map(tuple, result['next']))
+            row['diverged'] = modified_next != baseline_next
     return row
 
 
