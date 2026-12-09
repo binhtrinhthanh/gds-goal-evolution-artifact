@@ -1,0 +1,47 @@
+{
+  "domain": "blocks",
+  "instance": "probBLOCKS-4-0.pddl",
+  "scenario_index": 9,
+  "kind": "replace",
+  "checkpoint": 3,
+  "status": "exact",
+  "disjoint": true,
+  "optimal_costs": [
+    3,
+    9
+  ],
+  "optimal_successors": [
+    [
+      [
+        "(clear c)",
+        "(clear d)",
+        "(handempty)",
+        "(on b a)",
+        "(on c b)",
+        "(ontable a)",
+        "(ontable d)"
+      ]
+    ],
+    [
+      [
+        "(clear b)",
+        "(clear c)",
+        "(handempty)",
+        "(on b a)",
+        "(on c d)",
+        "(ontable a)",
+        "(ontable d)"
+      ],
+      [
+        "(clear b)",
+        "(clear c)",
+        "(clear d)",
+        "(handempty)",
+        "(on b a)",
+        "(ontable a)",
+        "(ontable c)",
+        "(ontable d)"
+      ]
+    ]
+  ]
+}

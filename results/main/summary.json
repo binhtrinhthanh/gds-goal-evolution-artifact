@@ -1,0 +1,393 @@
+{
+  "overall": {
+    "instances": 120,
+    "roots": {
+      "solved": 113,
+      "timeout": 7
+    },
+    "root_validated": 113,
+    "instances_with_comparable": 113,
+    "scenarios": 2111,
+    "comparable": 1743,
+    "diverged": 608,
+    "unchanged": 1135,
+    "both_nonterminal": 1737,
+    "both_nonterminal_diverged": 602,
+    "terminal_in_either_branch": 6,
+    "modified_branches": {
+      "timeout": 127,
+      "solved": 1743,
+      "unsolvable": 241
+    },
+    "baseline_branches": {
+      "solved": 2111
+    },
+    "invalid_solved_branches": 0,
+    "instance_mean": 0.33713346299170566,
+    "instance_bootstrap_ci95": [
+      0.30357229409189734,
+      0.37121646166346023
+    ],
+    "exact_attempts": 100,
+    "exact_completed": 13,
+    "exact_disjoint": 0,
+    "exact_planner_cost_agreements": 10,
+    "control_pass": 113,
+    "control_runs": 113
+  },
+  "domains": {
+    "blocks": {
+      "instances": 20,
+      "roots": {
+        "solved": 20
+      },
+      "root_validated": 20,
+      "instances_with_comparable": 20,
+      "scenarios": 271,
+      "comparable": 149,
+      "diverged": 48,
+      "unchanged": 101,
+      "both_nonterminal": 147,
+      "both_nonterminal_diverged": 46,
+      "terminal_in_either_branch": 2,
+      "modified_branches": {
+        "timeout": 100,
+        "solved": 149,
+        "unsolvable": 22
+      },
+      "baseline_branches": {
+        "solved": 271
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.33486652236652237,
+      "instance_bootstrap_ci95": [
+        0.24542748917748916,
+        0.4321879509379509
+      ],
+      "exact_attempts": 14,
+      "exact_completed": 1,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 0,
+      "control_pass": 20,
+      "control_runs": 20
+    },
+    "depot": {
+      "instances": 20,
+      "roots": {
+        "solved": 14,
+        "timeout": 6
+      },
+      "root_validated": 14,
+      "instances_with_comparable": 14,
+      "scenarios": 280,
+      "comparable": 256,
+      "diverged": 88,
+      "unchanged": 168,
+      "both_nonterminal": 256,
+      "both_nonterminal_diverged": 88,
+      "terminal_in_either_branch": 0,
+      "modified_branches": {
+        "solved": 256,
+        "timeout": 24
+      },
+      "baseline_branches": {
+        "solved": 280
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.3358076005521826,
+      "instance_bootstrap_ci95": [
+        0.26113864205969467,
+        0.41026647501105706
+      ],
+      "exact_attempts": 12,
+      "exact_completed": 4,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 4,
+      "control_pass": 14,
+      "control_runs": 14
+    },
+    "driverlog": {
+      "instances": 20,
+      "roots": {
+        "solved": 19,
+        "timeout": 1
+      },
+      "root_validated": 19,
+      "instances_with_comparable": 19,
+      "scenarios": 360,
+      "comparable": 356,
+      "diverged": 169,
+      "unchanged": 187,
+      "both_nonterminal": 356,
+      "both_nonterminal_diverged": 169,
+      "terminal_in_either_branch": 0,
+      "modified_branches": {
+        "solved": 356,
+        "unsolvable": 1,
+        "timeout": 3
+      },
+      "baseline_branches": {
+        "solved": 360
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.47230822153422775,
+      "instance_bootstrap_ci95": [
+        0.41099071207430343,
+        0.5335913312693499
+      ],
+      "exact_attempts": 16,
+      "exact_completed": 3,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 2,
+      "control_pass": 19,
+      "control_runs": 19
+    },
+    "logistics00": {
+      "instances": 20,
+      "roots": {
+        "solved": 20
+      },
+      "root_validated": 20,
+      "instances_with_comparable": 20,
+      "scenarios": 400,
+      "comparable": 222,
+      "diverged": 54,
+      "unchanged": 168,
+      "both_nonterminal": 222,
+      "both_nonterminal_diverged": 54,
+      "terminal_in_either_branch": 0,
+      "modified_branches": {
+        "unsolvable": 178,
+        "solved": 222
+      },
+      "baseline_branches": {
+        "solved": 400
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.24106976356976356,
+      "instance_bootstrap_ci95": [
+        0.19773434898434897,
+        0.2874192474192474
+      ],
+      "exact_attempts": 18,
+      "exact_completed": 0,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 0,
+      "control_pass": 20,
+      "control_runs": 20
+    },
+    "rovers": {
+      "instances": 20,
+      "roots": {
+        "solved": 20
+      },
+      "root_validated": 20,
+      "instances_with_comparable": 20,
+      "scenarios": 400,
+      "comparable": 399,
+      "diverged": 171,
+      "unchanged": 228,
+      "both_nonterminal": 395,
+      "both_nonterminal_diverged": 167,
+      "terminal_in_either_branch": 4,
+      "modified_branches": {
+        "solved": 399,
+        "unsolvable": 1
+      },
+      "baseline_branches": {
+        "solved": 400
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.4280263157894737,
+      "instance_bootstrap_ci95": [
+        0.34,
+        0.5130263157894737
+      ],
+      "exact_attempts": 20,
+      "exact_completed": 1,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 1,
+      "control_pass": 20,
+      "control_runs": 20
+    },
+    "satellite": {
+      "instances": 20,
+      "roots": {
+        "solved": 20
+      },
+      "root_validated": 20,
+      "instances_with_comparable": 20,
+      "scenarios": 400,
+      "comparable": 361,
+      "diverged": 78,
+      "unchanged": 283,
+      "both_nonterminal": 361,
+      "both_nonterminal_diverged": 78,
+      "terminal_in_either_branch": 0,
+      "modified_branches": {
+        "solved": 361,
+        "unsolvable": 39
+      },
+      "baseline_branches": {
+        "solved": 400
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.21708333333333332,
+      "instance_bootstrap_ci95": [
+        0.17208333333333334,
+        0.2623611111111111
+      ],
+      "exact_attempts": 20,
+      "exact_completed": 4,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 3,
+      "control_pass": 20,
+      "control_runs": 20
+    }
+  },
+  "operations": {
+    "add": {
+      "instances": 120,
+      "roots": {
+        "solved": 113,
+        "timeout": 7
+      },
+      "root_validated": 113,
+      "instances_with_comparable": 99,
+      "scenarios": 526,
+      "comparable": 384,
+      "diverged": 148,
+      "unchanged": 236,
+      "both_nonterminal": 384,
+      "both_nonterminal_diverged": 148,
+      "terminal_in_either_branch": 0,
+      "modified_branches": {
+        "timeout": 57,
+        "solved": 384,
+        "unsolvable": 85
+      },
+      "baseline_branches": {
+        "solved": 526
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.3501683501683502,
+      "instance_bootstrap_ci95": [
+        0.2919191919191919,
+        0.4079124579124579
+      ],
+      "exact_attempts": 25,
+      "exact_completed": 4,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 2,
+      "control_pass": 113,
+      "control_runs": 113
+    },
+    "drop": {
+      "instances": 120,
+      "roots": {
+        "solved": 113,
+        "timeout": 7
+      },
+      "root_validated": 113,
+      "instances_with_comparable": 113,
+      "scenarios": 565,
+      "comparable": 559,
+      "diverged": 118,
+      "unchanged": 441,
+      "both_nonterminal": 553,
+      "both_nonterminal_diverged": 112,
+      "terminal_in_either_branch": 6,
+      "modified_branches": {
+        "solved": 559,
+        "timeout": 6
+      },
+      "baseline_branches": {
+        "solved": 565
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.21061946902654868,
+      "instance_bootstrap_ci95": [
+        0.1752212389380531,
+        0.24690265486725665
+      ],
+      "exact_attempts": 28,
+      "exact_completed": 4,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 4,
+      "control_pass": 113,
+      "control_runs": 113
+    },
+    "replace": {
+      "instances": 120,
+      "roots": {
+        "solved": 113,
+        "timeout": 7
+      },
+      "root_validated": 113,
+      "instances_with_comparable": 110,
+      "scenarios": 565,
+      "comparable": 432,
+      "diverged": 188,
+      "unchanged": 244,
+      "both_nonterminal": 432,
+      "both_nonterminal_diverged": 188,
+      "terminal_in_either_branch": 0,
+      "modified_branches": {
+        "timeout": 60,
+        "solved": 432,
+        "unsolvable": 73
+      },
+      "baseline_branches": {
+        "solved": 565
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.4490909090909091,
+      "instance_bootstrap_ci95": [
+        0.3903030303030303,
+        0.5072727272727273
+      ],
+      "exact_attempts": 27,
+      "exact_completed": 3,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 3,
+      "control_pass": 113,
+      "control_runs": 113
+    },
+    "refine": {
+      "instances": 120,
+      "roots": {
+        "solved": 113,
+        "timeout": 7
+      },
+      "root_validated": 113,
+      "instances_with_comparable": 87,
+      "scenarios": 455,
+      "comparable": 368,
+      "diverged": 154,
+      "unchanged": 214,
+      "both_nonterminal": 368,
+      "both_nonterminal_diverged": 154,
+      "terminal_in_either_branch": 0,
+      "modified_branches": {
+        "solved": 368,
+        "timeout": 4,
+        "unsolvable": 83
+      },
+      "baseline_branches": {
+        "solved": 455
+      },
+      "invalid_solved_branches": 0,
+      "instance_mean": 0.39444444444444443,
+      "instance_bootstrap_ci95": [
+        0.3375478927203065,
+        0.4542145593869732
+      ],
+      "exact_attempts": 20,
+      "exact_completed": 2,
+      "exact_disjoint": 0,
+      "exact_planner_cost_agreements": 1,
+      "control_pass": 113,
+      "control_runs": 113
+    }
+  }
+}
