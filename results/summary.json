@@ -1,0 +1,20 @@
+{
+  "retry_limit_seconds": 60,
+  "root_retries": {
+    "timeout": 5,
+    "solved": 2
+  },
+  "root_validated_recoveries": 2,
+  "branch_retries": {
+    "invariant_unsolvable": 100,
+    "timeout": 12,
+    "solved": 15
+  },
+  "branch_validated_recoveries": 15,
+  "original_comparable": 1743,
+  "original_diverged": 608,
+  "additional_comparable": 15,
+  "additional_diverged": 8,
+  "updated_comparable": 1758,
+  "updated_diverged": 616
+}
