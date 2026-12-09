@@ -1,9 +1,0 @@
-Checking plan: release/witness/baseline.plan
-Plan executed successfully - checking goal
-Plan valid
-Final value: 3 
-
-Successful plans:
-Value: 3
- release/witness/baseline.plan 3 
-

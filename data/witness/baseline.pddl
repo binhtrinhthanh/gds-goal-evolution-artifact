@@ -1,6 +1,0 @@
-(define (problem BLOCKS-4-0)
-(:domain BLOCKS)
-(:objects D B A C )
-(:init (clear b) (clear d) (holding c) (on b a) (ontable a) (ontable d))
-(:goal (and (on b a) (on c b) (on d c)))
-)
