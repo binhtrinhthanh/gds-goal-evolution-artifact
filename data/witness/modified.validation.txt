@@ -1,0 +1,9 @@
+Checking plan: release/witness/modified.plan
+Plan executed successfully - checking goal
+Plan valid
+Final value: 13 
+
+Successful plans:
+Value: 13
+ release/witness/modified.plan 13 
+

@@ -1,0 +1,4 @@
+(stack c b)
+(pick-up d)
+(stack d c)
+; end of plan
