@@ -1,0 +1,1 @@
+{"domain": "blocks", "instance": "probBLOCKS-10-0.pddl", "scenario_index": 9, "previous_status": "timeout", "retry": {"status": "invariant_unsolvable", "cycle": ["b", "d", "c", "f", "j", "e", "h", "b"]}, "kind": "replace"}
