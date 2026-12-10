@@ -12,6 +12,7 @@ This research artifact accompanies the manuscript by Ninh-Thuan Truong and Thanh
 | [data/astar/results.json](data/astar/results.json) | Complete A* replay logs for the 26 exact pairs |
 | [results/main](results/main) | Per-domain and per-operation summaries, exact follow-up and audit results |
 | [results/timeout-sensitivity](results/timeout-sensitivity) | Sensitivity report, CSV table and summary JSON |
+| [results/supplement](results/supplement) | Goal compression (RQ4) and stratified exact follow-up (RQ3) |
 | [witness](witness) | PDDL branches, plans and VAL logs for the Blocksworld counterexample |
 
 ## Results
@@ -62,6 +63,17 @@ Validate the packaged witness directly.
     "$VALIDATOR" witness/domain.pddl witness/modified.pddl witness/modified.plan
 
 The source instance is the analysis unit. The A* cohort consists of completed exact follow-up pairs selected from observed divergent cases. It supports witness discovery and cost and successor membership checks within that cohort. See [PROTOCOL.md](PROTOCOL.md) for operational details.
+
+## Supplementary experiments
+
+Install the supplementary dependencies with `python -m pip install -r requirements-supplement.txt`.
+Use the same pinned benchmark checkout as above. Run these commands from the repository root.
+
+    python code/goal_compression.py data/main rerun/supplement
+    python code/p2_stratified.py data/main "$BENCHMARKS" rerun/supplement/p2_stratified.json
+
+See [the supplementary results](results/supplement/README.md) for the observed-domain
+compression guarantees and the stratified sample's completion counts.
 
 ## Contact
 
