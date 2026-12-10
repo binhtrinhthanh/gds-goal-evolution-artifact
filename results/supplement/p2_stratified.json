@@ -1,0 +1,1143 @@
+{
+  "seed": 20261211,
+  "per_stratum": 3,
+  "state_cap": 8000,
+  "operator_cap": 1500,
+  "population": 1743,
+  "strata": 23,
+  "sampled": 69,
+  "counts": {
+    "overlap": 6,
+    "state_cap": 38,
+    "operator_cap": 25
+  },
+  "pairs": [
+    {
+      "domain": "blocks",
+      "instance": "probBLOCKS-10-2.pddl",
+      "index": 3,
+      "kind": "add",
+      "operators": 220,
+      "status": "overlap",
+      "costs": [
+        9,
+        9
+      ],
+      "successors": [
+        [
+          [
+            "(clear b)",
+            "(clear e)",
+            "(clear g)",
+            "(handempty)",
+            "(on a f)",
+            "(on c a)",
+            "(on e i)",
+            "(on f j)",
+            "(on g h)",
+            "(on h c)",
+            "(on j d)",
+            "(ontable b)",
+            "(ontable d)",
+            "(ontable i)"
+          ]
+        ],
+        [
+          [
+            "(clear b)",
+            "(clear e)",
+            "(clear g)",
+            "(handempty)",
+            "(on a f)",
+            "(on c a)",
+            "(on e i)",
+            "(on f j)",
+            "(on g h)",
+            "(on h c)",
+            "(on j d)",
+            "(ontable b)",
+            "(ontable d)",
+            "(ontable i)"
+          ]
+        ]
+      ]
+    },
+    {
+      "domain": "blocks",
+      "instance": "probBLOCKS-11-0.pddl",
+      "index": 0,
+      "kind": "add",
+      "operators": 264,
+      "status": "state_cap"
+    },
+    {
+      "domain": "blocks",
+      "instance": "probBLOCKS-11-1.pddl",
+      "index": 11,
+      "kind": "replace",
+      "operators": 264,
+      "status": "state_cap"
+    },
+    {
+      "domain": "blocks",
+      "instance": "probBLOCKS-12-1.pddl",
+      "index": 6,
+      "kind": "drop",
+      "operators": 312,
+      "status": "state_cap"
+    },
+    {
+      "domain": "blocks",
+      "instance": "probBLOCKS-12-1.pddl",
+      "index": 9,
+      "kind": "replace",
+      "operators": 312,
+      "status": "state_cap"
+    },
+    {
+      "domain": "blocks",
+      "instance": "probBLOCKS-14-0.pddl",
+      "index": 3,
+      "kind": "add",
+      "operators": 420,
+      "status": "state_cap"
+    },
+    {
+      "domain": "blocks",
+      "instance": "probBLOCKS-14-0.pddl",
+      "index": 6,
+      "kind": "drop",
+      "operators": 420,
+      "status": "state_cap"
+    },
+    {
+      "domain": "blocks",
+      "instance": "probBLOCKS-15-0.pddl",
+      "index": 8,
+      "kind": "replace",
+      "operators": 480,
+      "status": "state_cap"
+    },
+    {
+      "domain": "blocks",
+      "instance": "probBLOCKS-4-1.pddl",
+      "index": 7,
+      "kind": "drop",
+      "operators": 40,
+      "status": "overlap",
+      "costs": [
+        8,
+        6
+      ],
+      "successors": [
+        [
+          [
+            "(clear a)",
+            "(clear b)",
+            "(holding c)",
+            "(on a d)",
+            "(ontable b)",
+            "(ontable d)"
+          ]
+        ],
+        [
+          [
+            "(clear a)",
+            "(clear b)",
+            "(holding c)",
+            "(on a d)",
+            "(ontable b)",
+            "(ontable d)"
+          ]
+        ]
+      ]
+    },
+    {
+      "domain": "depot",
+      "instance": "p04.pddl",
+      "index": 8,
+      "kind": "drop",
+      "operators": 1890,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p04.pddl",
+      "index": 18,
+      "kind": "refine",
+      "operators": 1890,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p07.pddl",
+      "index": 1,
+      "kind": "add",
+      "operators": 1530,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p07.pddl",
+      "index": 8,
+      "kind": "drop",
+      "operators": 1530,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p13.pddl",
+      "index": 6,
+      "kind": "drop",
+      "operators": 7848,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p13.pddl",
+      "index": 17,
+      "kind": "refine",
+      "operators": 7848,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p13.pddl",
+      "index": 14,
+      "kind": "replace",
+      "operators": 7848,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p16.pddl",
+      "index": 10,
+      "kind": "replace",
+      "operators": 6976,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p17.pddl",
+      "index": 2,
+      "kind": "add",
+      "operators": 14144,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p19.pddl",
+      "index": 0,
+      "kind": "add",
+      "operators": 22784,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p19.pddl",
+      "index": 16,
+      "kind": "refine",
+      "operators": 22784,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "depot",
+      "instance": "p19.pddl",
+      "index": 14,
+      "kind": "replace",
+      "operators": 22784,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p02.pddl",
+      "index": 1,
+      "kind": "drop",
+      "operators": 188,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p03.pddl",
+      "index": 4,
+      "kind": "add",
+      "operators": 192,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p04.pddl",
+      "index": 8,
+      "kind": "replace",
+      "operators": 256,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p05.pddl",
+      "index": 13,
+      "kind": "replace",
+      "operators": 264,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p08.pddl",
+      "index": 7,
+      "kind": "drop",
+      "operators": 450,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p09.pddl",
+      "index": 3,
+      "kind": "add",
+      "operators": 672,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p09.pddl",
+      "index": 18,
+      "kind": "refine",
+      "operators": 672,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p10.pddl",
+      "index": 3,
+      "kind": "add",
+      "operators": 948,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p10.pddl",
+      "index": 5,
+      "kind": "drop",
+      "operators": 948,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p10.pddl",
+      "index": 17,
+      "kind": "refine",
+      "operators": 948,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p11.pddl",
+      "index": 19,
+      "kind": "refine",
+      "operators": 1144,
+      "status": "state_cap"
+    },
+    {
+      "domain": "driverlog",
+      "instance": "p20.pddl",
+      "index": 12,
+      "kind": "replace",
+      "operators": 31140,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-12-0.pddl",
+      "index": 5,
+      "kind": "drop",
+      "operators": 1040,
+      "status": "state_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-13-1.pddl",
+      "index": 7,
+      "kind": "drop",
+      "operators": 2250,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-13-1.pddl",
+      "index": 14,
+      "kind": "replace",
+      "operators": 2250,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-14-0.pddl",
+      "index": 4,
+      "kind": "add",
+      "operators": 2250,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-4-0.pddl",
+      "index": 7,
+      "kind": "drop",
+      "operators": 164,
+      "status": "overlap",
+      "costs": [
+        5,
+        4
+      ],
+      "successors": [
+        [
+          [
+            "(airplane apn1)",
+            "(airport apt1)",
+            "(airport apt2)",
+            "(at apn1 apt1)",
+            "(at obj12 pos1)",
+            "(at obj13 apt1)",
+            "(at obj22 pos2)",
+            "(at tru1 apt1)",
+            "(at tru2 apt2)",
+            "(city cit1)",
+            "(city cit2)",
+            "(in obj11 tru1)",
+            "(in obj21 tru1)",
+            "(in obj23 tru1)",
+            "(in-city apt1 cit1)",
+            "(in-city apt2 cit2)",
+            "(in-city pos1 cit1)",
+            "(in-city pos2 cit2)",
+            "(location apt1)",
+            "(location apt2)",
+            "(location pos1)",
+            "(location pos2)",
+            "(package obj11)",
+            "(package obj12)",
+            "(package obj13)",
+            "(package obj21)",
+            "(package obj22)",
+            "(package obj23)",
+            "(truck tru1)",
+            "(truck tru2)"
+          ],
+          [
+            "(airplane apn1)",
+            "(airport apt1)",
+            "(airport apt2)",
+            "(at apn1 apt1)",
+            "(at obj11 apt1)",
+            "(at obj12 pos1)",
+            "(at obj22 pos2)",
+            "(at tru1 apt1)",
+            "(at tru2 apt2)",
+            "(city cit1)",
+            "(city cit2)",
+            "(in obj13 tru1)",
+            "(in obj21 tru1)",
+            "(in obj23 tru1)",
+            "(in-city apt1 cit1)",
+            "(in-city apt2 cit2)",
+            "(in-city pos1 cit1)",
+            "(in-city pos2 cit2)",
+            "(location apt1)",
+            "(location apt2)",
+            "(location pos1)",
+            "(location pos2)",
+            "(package obj11)",
+            "(package obj12)",
+            "(package obj13)",
+            "(package obj21)",
+            "(package obj22)",
+            "(package obj23)",
+            "(truck tru1)",
+            "(truck tru2)"
+          ]
+        ],
+        [
+          [
+            "(airplane apn1)",
+            "(airport apt1)",
+            "(airport apt2)",
+            "(at apn1 apt1)",
+            "(at obj12 pos1)",
+            "(at obj13 apt1)",
+            "(at obj22 pos2)",
+            "(at tru1 apt1)",
+            "(at tru2 apt2)",
+            "(city cit1)",
+            "(city cit2)",
+            "(in obj11 tru1)",
+            "(in obj21 tru1)",
+            "(in obj23 tru1)",
+            "(in-city apt1 cit1)",
+            "(in-city apt2 cit2)",
+            "(in-city pos1 cit1)",
+            "(in-city pos2 cit2)",
+            "(location apt1)",
+            "(location apt2)",
+            "(location pos1)",
+            "(location pos2)",
+            "(package obj11)",
+            "(package obj12)",
+            "(package obj13)",
+            "(package obj21)",
+            "(package obj22)",
+            "(package obj23)",
+            "(truck tru1)",
+            "(truck tru2)"
+          ],
+          [
+            "(airplane apn1)",
+            "(airport apt1)",
+            "(airport apt2)",
+            "(at apn1 apt1)",
+            "(at obj11 apt1)",
+            "(at obj12 pos1)",
+            "(at obj22 pos2)",
+            "(at tru1 apt1)",
+            "(at tru2 apt2)",
+            "(city cit1)",
+            "(city cit2)",
+            "(in obj13 tru1)",
+            "(in obj21 tru1)",
+            "(in obj23 tru1)",
+            "(in-city apt1 cit1)",
+            "(in-city apt2 cit2)",
+            "(in-city pos1 cit1)",
+            "(in-city pos2 cit2)",
+            "(location apt1)",
+            "(location apt2)",
+            "(location pos1)",
+            "(location pos2)",
+            "(package obj11)",
+            "(package obj12)",
+            "(package obj13)",
+            "(package obj21)",
+            "(package obj22)",
+            "(package obj23)",
+            "(truck tru1)",
+            "(truck tru2)"
+          ]
+        ]
+      ]
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-4-1.pddl",
+      "index": 14,
+      "kind": "replace",
+      "operators": 164,
+      "status": "state_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-5-0.pddl",
+      "index": 18,
+      "kind": "refine",
+      "operators": 164,
+      "status": "state_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-5-0.pddl",
+      "index": 13,
+      "kind": "replace",
+      "operators": 164,
+      "status": "state_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-5-1.pddl",
+      "index": 18,
+      "kind": "refine",
+      "operators": 164,
+      "status": "state_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-5-2.pddl",
+      "index": 18,
+      "kind": "refine",
+      "operators": 164,
+      "status": "state_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-6-1.pddl",
+      "index": 3,
+      "kind": "add",
+      "operators": 164,
+      "status": "state_cap"
+    },
+    {
+      "domain": "logistics00",
+      "instance": "probLOGISTICS-6-1.pddl",
+      "index": 4,
+      "kind": "add",
+      "operators": 164,
+      "status": "overlap",
+      "costs": [
+        7,
+        8
+      ],
+      "successors": [
+        [
+          [
+            "(airplane apn1)",
+            "(airport apt1)",
+            "(airport apt2)",
+            "(at apn1 apt1)",
+            "(at obj11 pos1)",
+            "(at obj12 apt1)",
+            "(at obj21 pos2)",
+            "(at obj23 pos2)",
+            "(at tru1 apt1)",
+            "(at tru2 apt2)",
+            "(city cit1)",
+            "(city cit2)",
+            "(in obj13 apn1)",
+            "(in obj22 tru2)",
+            "(in-city apt1 cit1)",
+            "(in-city apt2 cit2)",
+            "(in-city pos1 cit1)",
+            "(in-city pos2 cit2)",
+            "(location apt1)",
+            "(location apt2)",
+            "(location pos1)",
+            "(location pos2)",
+            "(package obj11)",
+            "(package obj12)",
+            "(package obj13)",
+            "(package obj21)",
+            "(package obj22)",
+            "(package obj23)",
+            "(truck tru1)",
+            "(truck tru2)"
+          ],
+          [
+            "(airplane apn1)",
+            "(airport apt1)",
+            "(airport apt2)",
+            "(at apn1 apt2)",
+            "(at obj11 pos1)",
+            "(at obj12 apt1)",
+            "(at obj21 pos2)",
+            "(at obj23 pos2)",
+            "(at tru1 apt1)",
+            "(at tru2 pos2)",
+            "(city cit1)",
+            "(city cit2)",
+            "(in obj13 apn1)",
+            "(in obj22 tru2)",
+            "(in-city apt1 cit1)",
+            "(in-city apt2 cit2)",
+            "(in-city pos1 cit1)",
+            "(in-city pos2 cit2)",
+            "(location apt1)",
+            "(location apt2)",
+            "(location pos1)",
+            "(location pos2)",
+            "(package obj11)",
+            "(package obj12)",
+            "(package obj13)",
+            "(package obj21)",
+            "(package obj22)",
+            "(package obj23)",
+            "(truck tru1)",
+            "(truck tru2)"
+          ]
+        ],
+        [
+          [
+            "(airplane apn1)",
+            "(airport apt1)",
+            "(airport apt2)",
+            "(at apn1 apt1)",
+            "(at obj11 pos1)",
+            "(at obj12 apt1)",
+            "(at obj21 pos2)",
+            "(at obj23 pos2)",
+            "(at tru1 apt1)",
+            "(at tru2 apt2)",
+            "(city cit1)",
+            "(city cit2)",
+            "(in obj13 apn1)",
+            "(in obj22 tru2)",
+            "(in-city apt1 cit1)",
+            "(in-city apt2 cit2)",
+            "(in-city pos1 cit1)",
+            "(in-city pos2 cit2)",
+            "(location apt1)",
+            "(location apt2)",
+            "(location pos1)",
+            "(location pos2)",
+            "(package obj11)",
+            "(package obj12)",
+            "(package obj13)",
+            "(package obj21)",
+            "(package obj22)",
+            "(package obj23)",
+            "(truck tru1)",
+            "(truck tru2)"
+          ],
+          [
+            "(airplane apn1)",
+            "(airport apt1)",
+            "(airport apt2)",
+            "(at apn1 apt2)",
+            "(at obj11 pos1)",
+            "(at obj12 apt1)",
+            "(at obj21 pos2)",
+            "(at obj23 pos2)",
+            "(at tru1 apt1)",
+            "(at tru2 pos2)",
+            "(city cit1)",
+            "(city cit2)",
+            "(in obj13 apn1)",
+            "(in obj22 tru2)",
+            "(in-city apt1 cit1)",
+            "(in-city apt2 cit2)",
+            "(in-city pos1 cit1)",
+            "(in-city pos2 cit2)",
+            "(location apt1)",
+            "(location apt2)",
+            "(location pos1)",
+            "(location pos2)",
+            "(package obj11)",
+            "(package obj12)",
+            "(package obj13)",
+            "(package obj21)",
+            "(package obj22)",
+            "(package obj23)",
+            "(truck tru1)",
+            "(truck tru2)"
+          ],
+          [
+            "(airplane apn1)",
+            "(airport apt1)",
+            "(airport apt2)",
+            "(at apn1 apt1)",
+            "(at obj11 pos1)",
+            "(at obj12 apt1)",
+            "(at obj21 pos2)",
+            "(at obj23 pos2)",
+            "(at tru1 pos1)",
+            "(at tru2 pos2)",
+            "(city cit1)",
+            "(city cit2)",
+            "(in obj13 apn1)",
+            "(in obj22 tru2)",
+            "(in-city apt1 cit1)",
+            "(in-city apt2 cit2)",
+            "(in-city pos1 cit1)",
+            "(in-city pos2 cit2)",
+            "(location apt1)",
+            "(location apt2)",
+            "(location pos1)",
+            "(location pos2)",
+            "(package obj11)",
+            "(package obj12)",
+            "(package obj13)",
+            "(package obj21)",
+            "(package obj22)",
+            "(package obj23)",
+            "(truck tru1)",
+            "(truck tru2)"
+          ]
+        ]
+      ]
+    },
+    {
+      "domain": "rovers",
+      "instance": "p02.pddl",
+      "index": 9,
+      "kind": "drop",
+      "operators": 77,
+      "status": "overlap",
+      "costs": [
+        4,
+        1
+      ],
+      "successors": [
+        [
+          [
+            "(at rover0 waypoint0)",
+            "(at_lander general waypoint1)",
+            "(at_soil_sample waypoint0)",
+            "(available rover0)",
+            "(calibration_target camera0 objective0)",
+            "(calibration_target camera1 objective1)",
+            "(can_traverse rover0 waypoint0 waypoint1)",
+            "(can_traverse rover0 waypoint0 waypoint2)",
+            "(can_traverse rover0 waypoint0 waypoint3)",
+            "(can_traverse rover0 waypoint1 waypoint0)",
+            "(can_traverse rover0 waypoint2 waypoint0)",
+            "(can_traverse rover0 waypoint3 waypoint0)",
+            "(channel_free general)",
+            "(communicated_image_data objective1 low_res)",
+            "(empty rover0store)",
+            "(equipped_for_imaging rover0)",
+            "(equipped_for_rock_analysis rover0)",
+            "(equipped_for_soil_analysis rover0)",
+            "(have_image rover0 objective1 low_res)",
+            "(have_rock_analysis rover0 waypoint0)",
+            "(on_board camera0 rover0)",
+            "(on_board camera1 rover0)",
+            "(store_of rover0store rover0)",
+            "(supports camera0 colour)",
+            "(supports camera0 high_res)",
+            "(supports camera0 low_res)",
+            "(supports camera1 high_res)",
+            "(visible waypoint0 waypoint1)",
+            "(visible waypoint0 waypoint2)",
+            "(visible waypoint0 waypoint3)",
+            "(visible waypoint1 waypoint0)",
+            "(visible waypoint1 waypoint2)",
+            "(visible waypoint1 waypoint3)",
+            "(visible waypoint2 waypoint0)",
+            "(visible waypoint2 waypoint1)",
+            "(visible waypoint2 waypoint3)",
+            "(visible waypoint3 waypoint0)",
+            "(visible waypoint3 waypoint1)",
+            "(visible waypoint3 waypoint2)",
+            "(visible_from objective0 waypoint0)",
+            "(visible_from objective1 waypoint0)",
+            "(visible_from objective1 waypoint1)",
+            "(visible_from objective1 waypoint2)"
+          ],
+          [
+            "(at rover0 waypoint0)",
+            "(at_lander general waypoint1)",
+            "(at_soil_sample waypoint0)",
+            "(available rover0)",
+            "(calibration_target camera0 objective0)",
+            "(calibration_target camera1 objective1)",
+            "(can_traverse rover0 waypoint0 waypoint1)",
+            "(can_traverse rover0 waypoint0 waypoint2)",
+            "(can_traverse rover0 waypoint0 waypoint3)",
+            "(can_traverse rover0 waypoint1 waypoint0)",
+            "(can_traverse rover0 waypoint2 waypoint0)",
+            "(can_traverse rover0 waypoint3 waypoint0)",
+            "(channel_free general)",
+            "(communicated_image_data objective1 low_res)",
+            "(communicated_rock_data waypoint0)",
+            "(equipped_for_imaging rover0)",
+            "(equipped_for_rock_analysis rover0)",
+            "(equipped_for_soil_analysis rover0)",
+            "(full rover0store)",
+            "(have_image rover0 objective1 low_res)",
+            "(have_rock_analysis rover0 waypoint0)",
+            "(on_board camera0 rover0)",
+            "(on_board camera1 rover0)",
+            "(store_of rover0store rover0)",
+            "(supports camera0 colour)",
+            "(supports camera0 high_res)",
+            "(supports camera0 low_res)",
+            "(supports camera1 high_res)",
+            "(visible waypoint0 waypoint1)",
+            "(visible waypoint0 waypoint2)",
+            "(visible waypoint0 waypoint3)",
+            "(visible waypoint1 waypoint0)",
+            "(visible waypoint1 waypoint2)",
+            "(visible waypoint1 waypoint3)",
+            "(visible waypoint2 waypoint0)",
+            "(visible waypoint2 waypoint1)",
+            "(visible waypoint2 waypoint3)",
+            "(visible waypoint3 waypoint0)",
+            "(visible waypoint3 waypoint1)",
+            "(visible waypoint3 waypoint2)",
+            "(visible_from objective0 waypoint0)",
+            "(visible_from objective1 waypoint0)",
+            "(visible_from objective1 waypoint1)",
+            "(visible_from objective1 waypoint2)"
+          ]
+        ],
+        [
+          [
+            "(at rover0 waypoint0)",
+            "(at_lander general waypoint1)",
+            "(at_soil_sample waypoint0)",
+            "(available rover0)",
+            "(calibration_target camera0 objective0)",
+            "(calibration_target camera1 objective1)",
+            "(can_traverse rover0 waypoint0 waypoint1)",
+            "(can_traverse rover0 waypoint0 waypoint2)",
+            "(can_traverse rover0 waypoint0 waypoint3)",
+            "(can_traverse rover0 waypoint1 waypoint0)",
+            "(can_traverse rover0 waypoint2 waypoint0)",
+            "(can_traverse rover0 waypoint3 waypoint0)",
+            "(channel_free general)",
+            "(communicated_image_data objective1 low_res)",
+            "(communicated_rock_data waypoint0)",
+            "(equipped_for_imaging rover0)",
+            "(equipped_for_rock_analysis rover0)",
+            "(equipped_for_soil_analysis rover0)",
+            "(full rover0store)",
+            "(have_image rover0 objective1 low_res)",
+            "(have_rock_analysis rover0 waypoint0)",
+            "(on_board camera0 rover0)",
+            "(on_board camera1 rover0)",
+            "(store_of rover0store rover0)",
+            "(supports camera0 colour)",
+            "(supports camera0 high_res)",
+            "(supports camera0 low_res)",
+            "(supports camera1 high_res)",
+            "(visible waypoint0 waypoint1)",
+            "(visible waypoint0 waypoint2)",
+            "(visible waypoint0 waypoint3)",
+            "(visible waypoint1 waypoint0)",
+            "(visible waypoint1 waypoint2)",
+            "(visible waypoint1 waypoint3)",
+            "(visible waypoint2 waypoint0)",
+            "(visible waypoint2 waypoint1)",
+            "(visible waypoint2 waypoint3)",
+            "(visible waypoint3 waypoint0)",
+            "(visible waypoint3 waypoint1)",
+            "(visible waypoint3 waypoint2)",
+            "(visible_from objective0 waypoint0)",
+            "(visible_from objective1 waypoint0)",
+            "(visible_from objective1 waypoint1)",
+            "(visible_from objective1 waypoint2)"
+          ]
+        ]
+      ]
+    },
+    {
+      "domain": "rovers",
+      "instance": "p07.pddl",
+      "index": 15,
+      "kind": "refine",
+      "operators": 261,
+      "status": "state_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p07.pddl",
+      "index": 10,
+      "kind": "replace",
+      "operators": 261,
+      "status": "state_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p08.pddl",
+      "index": 8,
+      "kind": "drop",
+      "operators": 494,
+      "status": "state_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p09.pddl",
+      "index": 2,
+      "kind": "add",
+      "operators": 519,
+      "status": "state_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p11.pddl",
+      "index": 1,
+      "kind": "add",
+      "operators": 814,
+      "status": "state_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p13.pddl",
+      "index": 16,
+      "kind": "refine",
+      "operators": 1205,
+      "status": "state_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p13.pddl",
+      "index": 11,
+      "kind": "replace",
+      "operators": 1205,
+      "status": "state_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p14.pddl",
+      "index": 7,
+      "kind": "drop",
+      "operators": 893,
+      "status": "state_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p17.pddl",
+      "index": 0,
+      "kind": "add",
+      "operators": 2216,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p19.pddl",
+      "index": 10,
+      "kind": "replace",
+      "operators": 4476,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "rovers",
+      "instance": "p20.pddl",
+      "index": 19,
+      "kind": "refine",
+      "operators": 7364,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p01-pfile1.pddl",
+      "index": 16,
+      "kind": "refine",
+      "operators": 59,
+      "status": "overlap",
+      "costs": [
+        5,
+        7
+      ],
+      "successors": [
+        [
+          [
+            "(calibrated instrument0)",
+            "(calibration_target instrument0 groundstation2)",
+            "(direction groundstation1)",
+            "(direction groundstation2)",
+            "(direction phenomenon3)",
+            "(direction phenomenon4)",
+            "(direction phenomenon6)",
+            "(direction star0)",
+            "(direction star5)",
+            "(have_image phenomenon4 thermograph0)",
+            "(instrument instrument0)",
+            "(mode image1)",
+            "(mode spectrograph2)",
+            "(mode thermograph0)",
+            "(on_board instrument0 satellite0)",
+            "(pointing satellite0 phenomenon4)",
+            "(power_on instrument0)",
+            "(satellite satellite0)",
+            "(supports instrument0 thermograph0)"
+          ]
+        ],
+        [
+          [
+            "(calibrated instrument0)",
+            "(calibration_target instrument0 groundstation2)",
+            "(direction groundstation1)",
+            "(direction groundstation2)",
+            "(direction phenomenon3)",
+            "(direction phenomenon4)",
+            "(direction phenomenon6)",
+            "(direction star0)",
+            "(direction star5)",
+            "(have_image phenomenon4 thermograph0)",
+            "(instrument instrument0)",
+            "(mode image1)",
+            "(mode spectrograph2)",
+            "(mode thermograph0)",
+            "(on_board instrument0 satellite0)",
+            "(pointing satellite0 phenomenon4)",
+            "(power_on instrument0)",
+            "(satellite satellite0)",
+            "(supports instrument0 thermograph0)"
+          ]
+        ]
+      ]
+    },
+    {
+      "domain": "satellite",
+      "instance": "p03-pfile3.pddl",
+      "index": 1,
+      "kind": "add",
+      "operators": 204,
+      "status": "state_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p06-pfile6.pddl",
+      "index": 6,
+      "kind": "drop",
+      "operators": 488,
+      "status": "state_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p07-pfile7.pddl",
+      "index": 18,
+      "kind": "refine",
+      "operators": 804,
+      "status": "state_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p08-pfile8.pddl",
+      "index": 3,
+      "kind": "add",
+      "operators": 1245,
+      "status": "state_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p08-pfile8.pddl",
+      "index": 6,
+      "kind": "drop",
+      "operators": 1245,
+      "status": "state_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p09-pfile9.pddl",
+      "index": 12,
+      "kind": "replace",
+      "operators": 1548,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p10-pfile10.pddl",
+      "index": 3,
+      "kind": "add",
+      "operators": 1869,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p10-pfile10.pddl",
+      "index": 5,
+      "kind": "drop",
+      "operators": 1869,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p13-pfile13.pddl",
+      "index": 13,
+      "kind": "replace",
+      "operators": 5067,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p18-pfile18.pddl",
+      "index": 19,
+      "kind": "refine",
+      "operators": 3714,
+      "status": "operator_cap"
+    },
+    {
+      "domain": "satellite",
+      "instance": "p18-pfile18.pddl",
+      "index": 10,
+      "kind": "replace",
+      "operators": 3714,
+      "status": "operator_cap"
+    }
+  ]
+}
