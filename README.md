@@ -74,6 +74,34 @@ Use the same pinned benchmark checkout as above. Run these commands from the rep
 
 See [the supplementary results](results/supplement/README.md) for the observed-domain
 compression guarantees and the stratified sample's completion counts.
+## Structural infeasibility certificates
+
+The supplementary structural analysis establishes infeasibility
+for 341 of the 368 excluded comparisons (92.66%) using
+domain-specific invariants and reachability conditions.
+
+| Domain | Certified infeasible tasks |
+|---|---:|
+| Blocksworld | 122 |
+| Logistics | 178 |
+| Satellite | 39 |
+| Driverlog | 1 |
+| Rovers | 1 |
+| **Total** | **341** |
+
+The analysis covers all 241 planner-reported unsolvable modified
+tasks and 100 modified tasks that reached the primary time limit.
+The remaining 27 modified tasks are evaluated separately in the
+timeout sensitivity analysis.
+
+To reproduce the structural analysis, run:
+
+```bash
+python addon/certificates.py data/main reproduced_certificates.json
+```
+
+The archived certificates are available in
+[certificates.json](addon/certificates.json).
 
 ## Contact
 
